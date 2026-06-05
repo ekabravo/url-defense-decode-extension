@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "URL Defense Link Decoder",
+  "version": "0.1.0",
+  "description": "Aggressively rewrites URL Defense-proxied page links to their original destinations.",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["decoder.js", "content.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ]
+}
